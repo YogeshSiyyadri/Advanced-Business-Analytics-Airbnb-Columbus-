@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_freq_categorize",
+  "source_file": "Air.sas",
+  "source_blob_sha": "90e370b22fac5a1dbce207407b98084565e70035",
+  "source_commit": "2375b49615d64c1a8d4469ead353ebb3893db746",
+  "notes": "Adapted from the numeric-level check + numeric-variable bucketing block. Exercises PROC FREQ NLEVELS and the author's accommodates/availability_30/bathrooms/bedrooms/beds threshold-based categorization DATA step, unchanged."
+}

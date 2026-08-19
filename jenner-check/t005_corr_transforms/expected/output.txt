@@ -1,0 +1,21 @@
+                    The CORR Procedure
+          4 Variables:    min_nights_tf   max_nights_tf   bpp_tf   num_reviews_tf
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+min_nights_tf         10   1.36613   0.87694  13.66130   0.69315   3.43399
+max_nights_tf         10   5.17230   1.45811  51.72302   2.70805   7.02643
+bpp_tf                10   0.58499   0.09881   5.84990   0.44721   0.70711
+num_reviews_tf        10   2.59014   1.42313  25.90137   0.00000   4.21951
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+            min_nights_tf  max_nights_tf    bpp_tf  num_reviews_tf
+--------  --------  --------  --------  --------
+min_nights_tf   1.00000  -0.07054   0.53100  -0.67030
+              .       0.8465    0.1143    0.0339
+max_nights_tf  -0.07054   1.00000  -0.00158   0.28213
+            0.8465      .       0.9965    0.4297
+bpp_tf     0.53100  -0.00158   1.00000  -0.22144
+            0.1143    0.9965      .       0.5387
+num_reviews_tf  -0.67030   0.28213  -0.22144   1.00000
+            0.0339    0.4297    0.5387      .

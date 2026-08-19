@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Work.Airbnb
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote Work.Airbnb (10 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA Work.Airbnb
+
+
+NOTE: Read 10 rows from Work.Airbnb.
+NOTE: Wrote Work.Airbnb (10 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

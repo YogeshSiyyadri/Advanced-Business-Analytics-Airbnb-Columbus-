@@ -1,0 +1,27 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.import
+Observations:  10
+Variables:     12
+
+Variables (in alphabetical order):
+
+  #  Variable                Type    Len  Format  Label
+---  ----------------------  ----  -----  ------  -----
+  1  accommodates             Num      8          
+  2  bathrooms                Num      8          
+  3  bedrooms                 Num      8          
+  4  beds                     Num      8          
+  5  host_acceptance_rate    Char     10          
+  6  host_response_rate      Char     10          
+  7  id                       Num      8          
+  8  latitude                 Num      8          
+  9  longitude                Num      8          
+ 10  neighbourhood_cleansed  Char     20          
+ 11  price                    Num      8          
+ 12  room_type               Char     20          
+
+-------------------------------------------------------------------------------
+

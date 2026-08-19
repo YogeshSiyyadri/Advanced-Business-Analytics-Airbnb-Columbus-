@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_univariate_price",
+  "source_file": "Air.sas",
+  "source_blob_sha": "90e370b22fac5a1dbce207407b98084565e70035",
+  "source_commit": "2375b49615d64c1a8d4469ead353ebb3893db746",
+  "notes": "Adapted from the char->numeric rate conversion + STEP 2 dependent-variable investigation. Exercises the author's INPUT(..,??best32.) rate conversion, PROC UNIVARIATE/HISTOGRAM on Price, and the WHERE 28<price<989 outlier trim + LOG(Price) transform, unchanged."
+}

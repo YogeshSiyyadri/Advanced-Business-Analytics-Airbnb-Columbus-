@@ -1,0 +1,28 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA WORK.import
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote WORK.import (12 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA WORK.import
+
+
+NOTE: Read 12 rows from WORK.import.
+NOTE: Wrote WORK.import (12 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: DATA WORK.Airbnb
+
+
+NOTE: Read 10 rows from WORK.import.
+NOTE: Wrote WORK.Airbnb (10 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_corr_transforms",
+  "source_file": "Air.sas",
+  "source_blob_sha": "90e370b22fac5a1dbce207407b98084565e70035",
+  "source_commit": "2375b49615d64c1a8d4469ead353ebb3893db746",
+  "notes": "Adapted from the predictor-transformation + correlation block. Exercises the author's log()/sqrt() transforms (min_nights_tf, max_nights_tf, bpp_tf, num_reviews_tf) and the PROC CORR VAR list, unchanged."
+}
