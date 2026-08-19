@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_contents_import",
+  "source_file": "Air.sas",
+  "source_blob_sha": "90e370b22fac5a1dbce207407b98084565e70035",
+  "source_commit": "2375b49615d64c1a8d4469ead353ebb3893db746",
+  "notes": "Adapted from the STEP 1 import + PROC CONTENTS block. Original reads ohio.xlsx via PROC IMPORT; here a 10-row inline DATALINES sample carries the same Inside-Airbnb-style Columbus, OH listing columns so PROC CONTENTS can run unmodified against a realistic column shape."
+}

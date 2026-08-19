@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-19T08:34:26.584578+00:00",
+  "_captured_run_id": "r_8129b7be35a7476fa9646d8819ec187f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote WORK.Airbnb (10 rows, 11 columns).",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

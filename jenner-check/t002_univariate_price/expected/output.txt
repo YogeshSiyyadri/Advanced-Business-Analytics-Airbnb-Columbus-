@@ -1,0 +1,112 @@
+                                                The UNIVARIATE Procedure
+                                                    Variable:  price
+
+                                                        Moments
+
+N                                 12    Sum Weights                       12
+Mean                      199.750000    Sum Observations         2397.000000
+Std Deviation             319.903430    Variance               102338.204545
+Skewness                    3.276935    Kurtosis                   11.066046
+Uncorrected SS        1604521.000000    Corrected SS          1125720.250000
+Coeff Variation           160.151905    Std Error Mean             92.348166
+
+            Basic Statistical Measures            
+
+Location              Variability                 
+--------  ----------  -------------  -------------
+Mean      199.750000  Std Deviation     319.903430
+Median    126.000000  Variance       102338.204545
+Mode               .  Range            1182.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min        18.000000
+1%            18.000000
+5%            18.000000
+10%           55.000000
+25% Q1        63.500000
+50% Median   126.000000
+75% Q3       160.000000
+90%          210.000000
+95%         1200.000000
+99%         1200.000000
+100% Max    1200.000000
+
+           Extreme Observations           
+
+      Lowest                Highest
+    Value       Obs        Value       Obs
+---------  --------  -----------  --------
+18.000000        10   142.000000        11
+55.000000         8   145.000000         1
+59.000000         5   175.000000         6
+68.000000         2   210.000000         3
+73.000000        12  1200.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   2.16301    Pr > |t|    0.0534
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Price_Log
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                        4.670959    Sum Observations           46.709586
+Std Deviation               0.480195    Variance                    0.230587
+Skewness                   -0.195660    Kurtosis                   -1.603576
+Uncorrected SS            220.253824    Corrected SS                2.075284
+Coeff Variation            10.280435    Std Error Mean              0.151851
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      4.670959  Std Deviation  0.480195
+Median    4.835147  Variance       0.230587
+Mode             .  Range          1.339774
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      4.007333
+1%          4.007333
+5%          4.007333
+10%         4.042435
+25% Q1      4.219508
+50% Median  4.835147
+75% Q3      4.976734
+90%         5.255947
+95%         5.347108
+99%         5.347108
+100% Max    5.347108
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+4.007333         8  4.882802         4
+4.077537         5  4.955827         9
+4.219508         2  4.976734         1
+4.290459        10  5.164786         6
+4.787492         7  5.347108         3
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  30.76016    Pr > |t|    <.0001
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+

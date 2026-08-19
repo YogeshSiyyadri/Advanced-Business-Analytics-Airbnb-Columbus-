@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_char_categorize",
+  "source_file": "Air.sas",
+  "source_blob_sha": "90e370b22fac5a1dbce207407b98084565e70035",
+  "source_commit": "2375b49615d64c1a8d4469ead353ebb3893db746",
+  "notes": "Adapted from the character-variable investigation + categorization block. Exercises PROC FREQ NLEVELS ORDER=FREQ and the author's neighbourhood_cleansed/property_type/room_type IN-list categorization (the exact Columbus, OH neighbourhood lists and category labels from the script), unchanged."
+}

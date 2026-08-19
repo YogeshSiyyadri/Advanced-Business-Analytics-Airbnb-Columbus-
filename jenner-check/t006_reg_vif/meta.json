@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_reg_vif",
+  "source_file": "Air.sas",
+  "source_blob_sha": "90e370b22fac5a1dbce207407b98084565e70035",
+  "source_commit": "2375b49615d64c1a8d4469ead353ebb3893db746",
+  "notes": "Adapted from the VIF-checking stepwise model block. Exercises the author's PROC REG MODEL statement with the full 15-predictor list, SELECTION=FORWARD, and VIF COLLIN, unchanged. Surfaced an anomaly: Jenner silently omits the VIF/Collinearity Diagnostics tables when SELECTION=FORWARD is combined with VIF COLLIN (no log warning) -- filed separately as a regression test, not mentioned in the PR."
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-19T08:34:26.584330+00:00",
+  "_captured_run_id": "r_263088aa5e7242e28a6a9279a94a9b4a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote WORK.import (10 rows, 12 columns).",
+    "NOTE: PROC CONTENTS completed: 10 observations, 12 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

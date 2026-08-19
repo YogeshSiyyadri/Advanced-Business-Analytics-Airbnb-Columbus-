@@ -1,0 +1,59 @@
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+neighbourhood_cleansed         10
+property_type                 9
+room_type                     4
+
+
+                                                    Cumulative    Cumulative
+neighbourhood_cleansed    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------
+Bronzeville                       1     10.00            1        10.00
+Douglas                           1     10.00            2        20.00
+Hyde Park                         1     10.00            3        30.00
+Lincoln Park                      1     10.00            4        40.00
+Logan Square                      1     10.00            5        50.00
+Near North Side                   1     10.00            6        60.00
+Rogers Park                       1     10.00            7        70.00
+South Shore                       1     10.00            8        80.00
+Uptown                            1     10.00            9        90.00
+West Town                         1     10.00           10       100.00
+
+                                                        Cumulative    Cumulative
+property_type                 Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------------
+Entire rental unit                    2     20.00            2        20.00
+Entire condo                          1     10.00            3        30.00
+Entire guest suite                    1     10.00            4        40.00
+Entire home                           1     10.00            5        50.00
+Entire serviced apartment             1     10.00            6        60.00
+Private room in condo                 1     10.00            7        70.00
+Private room in home                  1     10.00            8        80.00
+Room in hotel                         1     10.00            9        90.00
+Shared room in rental unit            1     10.00           10       100.00
+
+                                             Cumulative    Cumulative
+room_type          Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+Entire home/apt            6     60.00            6        60.00
+Private room               2     20.00            8        80.00
+Hotel room                 1     10.00            9        90.00
+Shared room                1     10.00           10       100.00
+
+neighbourhood_cleansed     hood_cat               property_type  property_cat        room_type  room_cat
+----------------------  -----------  --------------------------  ------------  ---------------  --------
+Near North Side         High-Demand  Entire rental unit          Primary       Entire home/apt  Home
+West Town               High-Demand  Entire condo                Seconda       Entire home/apt  Home
+Uptown                  Moderate-De  Private room in home        Seconda       Private room     Room
+Hyde Park               Moderate-De  Entire home                 Seconda       Entire home/apt  Home
+Bronzeville             Low-Demand   Shared room in rental unit  Others        Shared room      Room
+Lincoln Park            High-Demand  Entire rental unit          Primary       Entire home/apt  Home
+South Shore             Moderate-De  Private room in condo       Seconda       Private room     Room
+Logan Square            High-Demand  Entire serviced apartment   Seconda       Entire home/apt  Home
+Rogers Park             Moderate-De  Room in hotel               Seconda       Hotel room       Room
+Douglas                 Moderate-De  Entire guest suite          Seconda       Entire home/apt  Home
+

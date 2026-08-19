@@ -1,0 +1,48 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: Price_Log                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4         2.50443      0.62611      4.10    0.0770
+Error                   5         0.76398      0.15280                    
+Corrected Total         9         3.26841                                 
+
+Root MSE           0.39089    R-Square            0.7663
+Dependent Mean       4.69300    Adj R-Sq            0.5793
+Coeff Var          8.32924
+
+                          Parameter Estimates                          
+
+Variable               DF  Estimate  Standard Error   t Value  Pr > |t|
+---------------  --------  --------  --------------  --------  --------
+Intercept               1   4.86290         0.48725      9.98    0.0002
+minimum_nights          1  -0.02832         0.01631     -1.74    0.1431
+maximum_nights          1   0.00045         0.00038      1.18    0.2905
+bath_per_person         1  -1.62735         1.07352     -1.52    0.1900
+beds_per_person         1   0.94105         0.96455      0.98    0.3741
+
+               Output Statistics                
+
+     Obs  Dep Var Price_Log  Predicted  Residual
+--------  -----------------  ---------  --------
+       1             4.9700     5.1276   -0.1576
+       2             4.2200     4.5040   -0.2840
+       3             5.3500     5.3821   -0.0321
+       4             4.8800     4.5050    0.3750
+       5             4.0800     4.4054   -0.3254
+       6             5.1600     5.2306   -0.0706
+       7             4.7900     4.9800   -0.1900
+       8             4.0100     3.9847    0.0253
+       9             5.5800     4.9747    0.6053
+      10             3.8900     3.8359    0.0541
+
+                Summary of Forward Selection                 
+
+    Step  Variable Entered/Removed  Variable           Pr > F
+--------  ------------------------  ---------------  --------
+       1  Entered                   minimum_nights     0.0723
+       2  Entered                   maximum_nights     0.0404
+       3  Entered                   bath_per_person    0.2826
+       4  Entered                   beds_per_person    0.3741
+
